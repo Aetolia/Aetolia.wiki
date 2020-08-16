@@ -34,3 +34,6 @@ The other side of the river is cold and the elevation to find the Goddess is onl
 1. There are locations for food which give you a time period to make it up the hill. 
 2. A second method involves a little bit of crafting via quests, if you return back to the town the tailor will be able make you some crude clothes which give you a bunch more time before health loss (if you supply them with the materials). 
 3. The last method is that this option is completely optional 100% if you choose it to be. If you choose to go to the south not the north of your father, you will get access to Bombs in a mini-dungeon cave. You can take these bombs to another cave near the river over to the west. This will lead you out just under the entrance of the dungeon. This is opened with bombs again but also is opened with a boulder from the outside as a shortcut to get back.
+
+# Dungeon #1: 
+The dungeon looks like a large castle like house built into the side of the mountain/hill. This dungeon story wise belonged to the original Adrian. This is the completely generic dungeon in that you can give them the basic weapons but you can't assume they've aquired the extras.
