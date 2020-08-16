@@ -1,4 +1,4 @@
-# Introduction Chapter
+# Your first steps!
 The game begins with you walking along side your father through the woods. You get to a point where you can start hunting which is the purpose for you being in the woods. Whilst shooting a deer, a portal emerges and evil enemies march out. Your father draws his sword and goes to attack them. As he does so his Sword shatters into a black pieces. He's pushed off screen and you are encouraged to follow with nothing more than a shield and the shield on your back.
 
 ## Tutorial Begins
@@ -19,4 +19,10 @@ When you reach the tile with your father the entrance is you'll be told about [m
 ### Start of your first Quest
 You'll find your father who tells you: "Evil has returned, you must find strength from the Goddess North" "Save the town, Save our family!"
 Your father gives you a better sword and some food. The quest changes to find the Goddess in the North.
+
+# The path north
+The path north involves enemies which are not just hanging about but now have more advanced AI and are in [enemy camps](https://github.com/Aetolia/Aetolia/wiki/Feature:-Enemy-Camps). These give the player a little bit of challenge to defeat but equally have different methods of going about defeating them. There are two along their path before they hit something a little bit different.
+
+## Side Quests
+Sometimes, and regularly you'll hit things along your path which move your attention away from the main item at hand. At some point along the path to the north fairies cross your path heading to the west. If you follow them, they'll lead to a sealed in cave where some voice from inside will cry out for help: "If anyone can hear me, return a bomb from the West and I'll reward you". This has you heading a little bit further west to an enemy camp where they're all celebrating a huge bomb in the centre. If you defeat the camp the bomb will talk to you: "I'm filled with fairy hate. Return me to my Queen!". If you do so the cave entrance and the entire hill/mountain will explode revealing a fairy fountain. The fairy Queen will reward you with XXXX. This becomes a position you can warp to at any point.
 
