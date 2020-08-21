@@ -10,3 +10,6 @@
 * [Tira](https://github.com/Aetolia/Aetolia/wiki/Race:-Tira)
 * [Woven](https://github.com/Aetolia/Aetolia/wiki/Race:-Woven)
 * [Zesta](https://github.com/Aetolia/Aetolia/wiki/Race:-Zesta)
+# Gameplay
+## Calls
+* [What are Calls?](https://github.com/Aetolia/Aetolia/wiki/Calls:-What-are-they%3F)
