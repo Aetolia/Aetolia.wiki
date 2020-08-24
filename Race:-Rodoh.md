@@ -4,7 +4,7 @@ The Rodoh are the smaller of the two Races in the mountains. They are round and 
 # Traits
 
 # General Location in Aetolia
-The colder mountain generally but deep inside with lava pouring into the main chamber. You'll find them all over the mountain but not all the Rodoh can take the very extreme heat of the Volcano.
+The colder mountain generally but deep inside with lava pouring into the main chamber. You'll find them all over the mountain but not all the Rodoh can take the very extreme heat of the Volcano. The Rodoh are capable of heating up with their insides warm and churning as they move. This allows them to move through the snow and leave trails behind them. The only places you do not see Rodoh are near or surrounded by bodies of water, this isn't so much a rust problem as it is a movement problem. There isn't much need for Rodoh to venture out over the oceans or water so this terrain isn't particularly inviting. Additionally, they can not venture far into the desert due to their limited movement.
 
 # Place in the Story
 
