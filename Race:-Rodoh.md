@@ -1,4 +1,5 @@
 # Introduction
+The Rodoh are the smaller of the two Races in the mountains. They are round and made of metal although ancient Rodoh have been made from rock and the most prestige have their lower bodies replaced with a rock-like material after retirement in order to allow their bodies to preserve their shape. The Rodoh generally serve a purpose in the supply of precious metals as they are great blacksmiths however generally they require their sister Race Hodor to help them along.
 
 # Traits
 
