@@ -1,4 +1,5 @@
 **Forward**
+***
 Some projects are a passion, some more difficult than anything the coder has attempted and some bigger than they'll probably complete. Legend of Aetolia is all three of these, it's a Game project I do not expect to finish in my lifetime. I do not expect to hit my milestones although I will try my best. Instead this project is an attempt to get out this huge universe in my head which if not through a video game would have been several books with short stories.
 
 # What is this?
