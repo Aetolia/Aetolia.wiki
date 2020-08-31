@@ -1,0 +1,2 @@
+# Basics
+[Archelaos](https://github.com/Aetolia/Aetolia/wiki/Terms#archelaos) of the [Zesta](https://github.com/Aetolia/Aetolia/wiki/Terms#zesta) for 33 years succumbing to the curse and remaining within the temple ever since. Grata in race and key part in Merciful Wednesday.
