@@ -1,0 +1,2 @@
+# Basics
+[Archelaos](https://github.com/Aetolia/Aetolia/wiki/Terms#archelaos) of the [Pracor](https://github.com/Aetolia/Aetolia/wiki/Terms#pracor) for 40 years (full term). Grata in race and key part in Merciful Wednesday.
