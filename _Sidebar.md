@@ -9,7 +9,7 @@
 * [Rodoh](https://github.com/Aetolia/Aetolia/wiki/Race:-Rodoh)
 * [Tira](https://github.com/Aetolia/Aetolia/wiki/Race:-Tira)
 * [Woven](https://github.com/Aetolia/Aetolia/wiki/Race:-Woven)
-* [Zesta](https://github.com/Aetolia/Aetolia/wiki/Race:-Zesta)
+* [Grata](https://github.com/Aetolia/Aetolia/wiki/Race:-Grata)
 # Gameplay
 ## Calls
 * [What are Calls?](https://github.com/Aetolia/Aetolia/wiki/Calls:-What-are-they%3F)
