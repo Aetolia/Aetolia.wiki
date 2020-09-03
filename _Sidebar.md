@@ -1,3 +1,4 @@
+[World Basics](https://github.com/Aetolia/Aetolia/wiki/World-Basics)
 # Locations
 ## Provience
 [Adrian's watch](https://github.com/Aetolia/Aetolia/wiki/Province:-Adrian's-watch)
